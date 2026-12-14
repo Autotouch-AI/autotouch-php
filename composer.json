@@ -1,0 +1,54 @@
+{
+    "name": "autotouch/autotouch-php",
+    "description": "Official PHP SDK for the Autotouch AI REST API — manage leads, companies, and authentication from PHP.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://www.autotouch.ai",
+    "keywords": [
+        "autotouch",
+        "autotouch-ai",
+        "sales-engagement",
+        "outbound",
+        "crm",
+        "leads",
+        "companies",
+        "sdk",
+        "api"
+    ],
+    "authors": [
+        {
+            "name": "Autotouch AI",
+            "homepage": "https://www.autotouch.ai"
+        }
+    ],
+    "support": {
+        "docs": "https://www.autotouch.ai/docs/api/quickstart",
+        "issues": "https://github.com/Autotouch-AI/autotouch-php/issues",
+        "source": "https://github.com/Autotouch-AI/autotouch-php"
+    },
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Autotouch\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Autotouch\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
